@@ -13,11 +13,11 @@ namespace Assignment3._1._1
             {
                 if (i % 2 == 0)
                 {
-                    sb.Append(" ");
-                    sb.Append(i);
+                    
+                    sb.Append(i + " ");
                 }
             }
-            return sb.ToString();
+            return sb.ToString().TrimEnd();
         }
 
         static void Main(string[] args)
